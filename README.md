@@ -93,9 +93,9 @@ Example of object detection on an uploaded image, with detected objects and boun
 
 Examples of object detection during video processing.
 
-![Video Detection - Example 1](assets/screenshots/videodetection/video_detection_1.png)
+![Video Detection - Example 1](assets/screenshots/video_detection/video_detection_1.png)
 
-![Video Detection - Example 2](assets/screenshots/videodetection/video_detection_2.png)
+![Video Detection - Example 2](assets/screenshots/video_detection/video_detection_2.png)
 
 ## 🛠️ Technologies and Tools
 
