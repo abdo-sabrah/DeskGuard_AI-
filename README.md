@@ -124,7 +124,7 @@ deskguard_ai/
 │
 ├── notebooks/
 │   ├── 01_initial_model_development.ipynb
-│   └── 02_improved_experimental_methodology.ipynb
+│   └── 02_DeskGuard_AI_clean final.ipynb
 │
 └── assets/
     └── screenshots/
