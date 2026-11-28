@@ -71,21 +71,31 @@ Key improvements included:
 
 **Outcome:** Introduced a more systematic experimental methodology and a stronger basis for comparing object detection approaches.
 
-## 📸 Application Screenshots
+## Application Screenshots
 
-The following section showcases the deployed DeskGuard AI application.
+### 1. Dashboard
 
-### Dashboard
-<!-- Add your dashboard screenshot here -->
-![DeskGuard AI Dashboard](assets/screenshots/dashboard.png)
+The DeskGuard AI dashboard interface, showing the application's monitoring overview.
 
-### Image Detection
-<!-- Add your image detection screenshot here -->
-![Image Detection Results](assets/screenshots/image_detection.png)
+![Dashboard - View 1](assets/screenshots/dashboard/dashboard_1.png)
 
-### Detection Results
-<!-- Add your annotated image screenshot here -->
-![Annotated Detection Results](assets/screenshots/detection_results.png)
+![Dashboard - View 2](assets/screenshots/dashboard/dashboard_2.png)
+
+![Dashboard - View 3](assets/screenshots/dashboard/dashboard_3.png)
+
+### 2. Image Detection
+
+Example of object detection on an uploaded image, with detected objects and bounding boxes displayed.
+
+![Image Detection](assets/screenshots/image_detection/image_detection.png)
+
+### 3. Video Detection
+
+Examples of object detection during video processing.
+
+![Video Detection - Example 1](assets/screenshots/video_detection/video_detection_1.png)
+
+![Video Detection - Example 2](assets/screenshots/video_detection/video_detection_2.png)
 
 ## 🛠️ Technologies and Tools
 
