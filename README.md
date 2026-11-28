@@ -87,15 +87,15 @@ The DeskGuard AI dashboard interface, showing the application's monitoring overv
 
 Example of object detection on an uploaded image, with detected objects and bounding boxes displayed.
 
-![Image Detection](assets/screenshots/image_detection/image_detection.png)
+![Image Detection](assets/screenshots/imagedetection/image_detection.png)
 
 ### 3. Video Detection
 
 Examples of object detection during video processing.
 
-![Video Detection - Example 1](assets/screenshots/video_detection/video_detection_1.png)
+![Video Detection - Example 1](assets/screenshots/videodetection/video_detection_1.png)
 
-![Video Detection - Example 2](assets/screenshots/video_detection/video_detection_2.png)
+![Video Detection - Example 2](assets/screenshots/videodetection/video_detection_2.png)
 
 ## 🛠️ Technologies and Tools
 
